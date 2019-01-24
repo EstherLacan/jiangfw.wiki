@@ -3,3 +3,4 @@
 * 前端框架
     * [CLI](https://github.com/EstherLacan/jiangfw/wiki/CLI)
     * [Webpack](https://github.com/EstherLacan/jiangfw/wiki/Webpack)
+    * [maven](https://github.com/EstherLacan/jiangfw/wiki/maven)
